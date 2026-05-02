@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+*.keras
+*.h5
+dataset/
+.ipynb_checkpoints/
+*.png
+.env
